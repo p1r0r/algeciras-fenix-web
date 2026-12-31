@@ -22,7 +22,7 @@
     h1 { font-size:clamp(1.45rem,2.4vw,2.4rem); letter-spacing:-.025em }
     header a { display:inline-flex; align-items:center; min-height:44px; font-weight:600 }
     .layout { display:grid; grid-template-columns:minmax(0,1.8fr) minmax(21rem,1fr); min-height:calc(100dvh - 105px) }
-    .stage { position:relative; min-width:0; min-height:560px; background:#b7c9d1 }
+    .stage { position:sticky; top:0; min-width:0; height:calc(100dvh - 8rem); min-height:360px; background:#b7c9d1 }
     .stage > img { display:block; position:absolute; inset:0; width:100%; height:100%; object-fit:cover }
     canvas { display:block; width:100%; height:100%; position:absolute; inset:0; touch-action:none }
     #framing { position:absolute; top:1rem; left:1rem; display:flex; gap:.3rem; padding:.3rem; background:#f6f1e5; box-shadow:0 6px 20px #173d3a35 }
@@ -56,7 +56,7 @@
     ::selection { background:#c9d8bd; color:#173d3a }
     @media(max-width:900px) {
       .layout { display:block }
-      .stage { height:clamp(320px,55dvh,620px); min-height:0 }
+      .stage { position:relative; height:clamp(320px,55dvh,620px); min-height:0 }
       aside { border-left:0 }
     }
     @media(max-width:540px) {
