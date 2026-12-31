@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Reconstrucción métrica · Algeciras Fénix</title>
+  <style>
+    :root { color-scheme:light; font:100%/1.6 'Segoe UI',system-ui,sans-serif; background:#f6f1e5; color:#173d3a }
+    * { box-sizing:border-box }
+    [hidden] { display:none !important }
+    body, h1, h2, p { margin:0 }
+    a { color:#833c29; text-underline-offset:.2em }
+    a:hover { color:#56271c }
+    a:focus-visible, button:focus-visible { outline:3px solid #ab451e; outline-offset:3px }
+    .skip { position:absolute; z-index:5; inset:0 auto auto 0; padding:.8rem 1rem; background:#fff; transform:translateY(-150%) }
+    .skip:focus { transform:none }
+    header { padding:clamp(1rem,2.5vw,2rem) clamp(1rem,4vw,4rem); display:flex; align-items:center; justify-content:space-between; gap:1rem; border-bottom:1px solid #c8c0ab }
+    .masthead { display:flex; flex-direction:column; gap:.15rem }
+    .masthead span { font-size:.8rem; font-weight:700; color:#71432d }
+    h1, h2 { font-family:Georgia,'Times New Roman',serif; font-weight:400; line-height:1.15; text-wrap:balance }
+    h1 { font-size:clamp(1.45rem,2.4vw,2.4rem); letter-spacing:-.025em }
+    header a { display:inline-flex; align-items:center; min-height:44px; font-weight:600 }
+    .layout { display:grid; grid-template-columns:minmax(0,1.8fr) minmax(21rem,1fr); min-height:calc(100dvh - 105px) }
+    .stage { position:relative; min-width:0; min-height:560px; background:#b7c9d1 }
+    .stage > img { display:block; position:absolute; inset:0; width:100%; height:100%; object-fit:cover }
+    canvas { display:block; width:100%; height:100%; position:absolute; inset:0; touch-action:none }
+    #framing { position:absolute; top:1rem; left:1rem; display:flex; gap:.3rem; padding:.3rem; background:#f6f1e5; box-shadow:0 6px 20px #173d3a35 }
+    #framing button { min-height:44px }
+    #framing button[aria-pressed=true] { background:#173d3a; color:#fff9eb }
+    #status { position:absolute; left:clamp(1rem,3vw,2.5rem); bottom:clamp(1rem,3vw,2.5rem); max-width:calc(100% - 2rem); padding:.6rem .9rem; background:#173d3a; color:#fff9eb; font-size:.9rem; box-shadow:0 6px 20px #173d3a35 }
+    aside { min-width:0; padding:clamp(1.5rem,3.2vw,3rem); background:#f6f1e5; border-left:1px solid #c8c0ab }
+    .aside-intro { max-width:55ch; margin-bottom:1.5rem; color:#43534c }
+    .aside-intro strong { color:#173d3a }
+    .choices { display:flex; flex-wrap:wrap; gap:.55rem; margin-bottom:2rem; padding-bottom:1.6rem; border-bottom:1px solid #c8c0ab }
+    button { font:600 .91rem/1.25 'Segoe UI',system-ui,sans-serif; min-height:44px; border:1px solid #687c70; background:transparent; color:#173d3a; padding:.6rem .8rem; cursor:pointer; text-align:left }
+    button:hover { background:#ebe4d3 }
+    button:disabled { opacity:.5; cursor:not-allowed }
+    button[aria-pressed=true] { background:#173d3a; border-color:#173d3a; color:#fff9eb }
+    button[aria-pressed=true]:hover { background:#24544d }
+    .choices button:first-child { flex-basis:100%; font-family:Georgia,'Times New Roman',serif; font-size:1.1rem; padding:.85rem 1rem }
+    .choices button:focus-visible { outline-offset:2px }
+    aside section { max-width:65ch }
+    aside section h2 { font-size:clamp(1.85rem,2.5vw,2.65rem); margin-bottom:1.15rem }
+    aside section p + p { margin-top:1rem }
+    aside section strong { color:#833c29 }
+    aside small { display:block; margin-top:1.5rem; padding-top:1rem; border-top:1px solid #c8c0ab; font-size:.86rem; line-height:1.55; color:#43534c }
+    #plan, #islandPlan { display:block; width:100%; height:auto; margin-top:1.4rem; border:1px solid #c8c0ab }
+    .views { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-top:1.5rem }
+    .views figure { min-width:0; margin:0 }
+    .views img { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; background:#c5cfcc }
+    .views figure:last-child img { height:auto; aspect-ratio:auto }
+    .views figcaption { margin-top:.4rem; font-size:.8rem; color:#43534c; line-height:1.35 }
+    .download { max-width:65ch; margin-top:2rem; padding-top:1.25rem; border-top:2px solid #173d3a; display:flex; flex-wrap:wrap; gap:.6rem 1.5rem }
+    .download a { display:inline-flex; align-items:center; min-height:44px; font-weight:600 }
+    ::selection { background:#c9d8bd; color:#173d3a }
+    @media(max-width:900px) {
+      .layout { display:block }
+      .stage { height:clamp(320px,55dvh,620px); min-height:0 }
+      aside { border-left:0 }
+    }
+    @media(max-width:540px) {
+      header { align-items:flex-start; flex-direction:column; gap:.5rem }
+      .choices { gap:.45rem }
+      .choices button:not(:first-child) { flex:1 1 calc(50% - .45rem) }
+      .stage { height:clamp(300px,48dvh,460px) }
+      .views { grid-template-columns:1fr }
+      .views img { aspect-ratio:16/9 }
+      #framing { top:.5rem; left:.5rem }
+    }
+  </style>
+  <script type="module" src="./reconstruccion.js"></script>
+</head>
+<body>
+  <a class="skip" href="#modelOptions">Saltar a los modelos</a>
+  <header>
+    <div class="masthead"><span>Algeciras Fénix · archivo visual</span><h1>Reconstrucción e hipótesis</h1></div>
+    <a href="./index.html#area=world">Volver al atlas</a>
+  </header>
+  <main class="layout">
+    <div class="stage"><img id="preview" src="./algeciras-ciudad-bahia-blender.png" alt="Vista de la ciudad y la bahía generada en Blender"><canvas id="model" hidden aria-label="Modelo tridimensional; arrastra para girar y usa la rueda para acercar. Las descripciones están a continuación."></canvas><div id="framing" role="group" aria-label="Encuadre de la escena integrada" hidden><button type="button" data-frame="city" aria-pressed="true">Ciudad y puerto</button><button type="button" data-frame="all" aria-pressed="false">Territorio completo</button></div><div id="status" role="status">Cargando modelos…</div></div>
+    <aside>
+      <p class="aside-intro">Vistas construidas a partir de fuentes de distintas fechas. <strong>Las posiciones relativas no están georreferenciadas.</strong> Elige una escena y consulta sus límites documentales.</p>
+      <div class="choices" id="modelOptions" role="group" aria-label="Elegir modelo" tabindex="-1">
+        <button type="button" data-model="integrated" aria-pressed="true">Algeciras y su bahía · escena integrada</button>
+        <button data-model="tower" aria-pressed="false">Guadalmesí</button>
+        <button data-model="fraile" aria-pressed="false">Torre del Fraile</button>
+        <button data-model="carnero" aria-pressed="false">Punta Carnero</button>
+        <button data-model="island" aria-pressed="false">Isla Verde · 1734</button>
+        <button data-model="san" aria-pressed="false">San García</button>
+        <button data-model="city" aria-pressed="false">Costa · Verboom 1726</button>
+      </div>
+      <section id="integratedNotes">
+        <h2>Una bahía, documentos de distintos años</h2>
+        <p>La escena integrada permite recorrer juntos ciudad, costa y defensas como <strong>lectura espacial interpretativa</strong>, no como restitución exacta de un instante histórico.</p>
+        <p>El plano de la población fechado en <strong>1736</strong> sirve para leer la trama urbana. La planta de <strong>Isla Verde de 1734</strong> documenta obras proyectadas o en cimientos; no representa un fuerte ya terminado. Las torres, los alzados, el relieve y la separación entre lugares incluyen hipótesis.</p>
+        <div class="views">
+          <figure><img src="./algeciras-ciudad-bahia-blender.png" loading="lazy" alt="Vista aérea de la ciudad y el puerto en la escena integrada de Blender"><figcaption>Ciudad y bahía · render de la reconstrucción.</figcaption></figure>
+          <figure><img src="./algeciras-escena-completa-blender.png" loading="lazy" alt="Vista territorial de la bahía y los emplazamientos modelados"><figcaption>Alcance territorial · emplazamientos aproximados.</figcaption></figure>
+        </div>
+        <small>Fuentes de referencia: IECA1989000429 (población, 29 junio 1736) e IECA1989000693 (Isla Verde, 30 julio 1734). Las escalas de ambas láminas no se trasladan a un único sistema de coordenadas.</small>
+      </section>
+      <section id="towerNotes" hidden>
+        <h2>Torre de Guadalmesí</h2>
+        <p>Plinto, alambor, muro hueco, puerta elevada, dos boceles, ladronera, vanos opuestos y terrado a barbeta. Volumen arquitectónico en Blender; no una marca sobre el mapa.</p>
+        <p><strong>Cotas hipotéticas.</strong> Diámetro base 14,7 m; altura 12,35 m. La monografía describe rasgos, pero falta alzado acotado y emplazamiento georreferenciado. Torre presentada por separado para no fingir su posición respecto a la ciudad.</p>
+        <small>Fuente: Sáez Rodríguez, <cite>Almenaras en el Estrecho</cite>, pp. 217–222. Hiladas, acceso y acabados son interpretación.</small>
+      </section>
+      <section id="fraileNotes" hidden>
+        <h2>Torre del Fraile</h2>
+        <p>Planta cuadrangular con talud y dos ladroneras. Garita de escalera con cubierta de losas y otra con cúpula de ladrillo. Muro hueco y acceso elevado.</p>
+        <p><strong>Cotas hipotéticas:</strong> base 9,6 m; altura 10,5 m. No existe aquí levantamiento acotado ni posición georreferenciada. Aparejo, acceso y alturas son recreaciones.</p>
+        <small>Fuente: Sáez Rodríguez, <cite>Almenaras en el Estrecho</cite>, cap. 14.16. No confundir con batería de San Diego.</small>
+      </section>
+      <section id="carneroNotes" hidden>
+        <h2>Torre de Punta Carnero</h2>
+        <p>Volumen cuadrangular con cuatro ladroneras de esquina. Talud, forjado, entrada elevada y juntas de cantería como lectura arquitectónica provisional.</p>
+        <p><strong>Cotas hipotéticas:</strong> base 13,4 m; altura 14,4 m. El plano de 1849 citado por Sáez no está entre las láminas locales; imposible contrastar visualmente este alzado aún.</p>
+        <small>Fuente: Sáez Rodríguez, <cite>Almenaras en el Estrecho</cite>, cap. 15.1. Este modelo no afirma el estado construido en 1730.</small>
+      </section>
+      <section id="islandNotes" hidden>
+        <h2>Isla Verde · julio 1734</h2>
+        <p>Contorno, alineaciones de baterías y cimientos de cuartel y polvorín modelados en Blender desde la planta. No se representa como fuerte concluido.</p>
+        <p>Barra gráfica: 30 toesas / 462 px ≈ 0,127 m/px. Posición de la isla respecto a la ciudad aún sin anclaje; altura, grueso de parapetos y terreno son inferidos o hipotéticos.</p>
+        <img id="islandPlan" src="./20069300-bn.jpg" alt="Plano y perfil de Isla Verde de Subreville, julio de 1734; algunas obras figuran en cimientos">
+        <small>IECA1989000693 · Subreville, 30 julio 1734. La planta (1:576) y el perfil (1:278) no comparten escala.</small>
+      </section>
+      <section id="sanNotes" hidden>
+        <h2>San García · torre y recinto</h2>
+        <p>La torre cilíndrica de vigilancia y su entrada elevada anteceden al recinto artillero. Ambos se muestran como elementos distintos, no como una sola obra documentada.</p>
+        <p><strong>Cotas y planta del fuerte hipotéticas:</strong> las fuentes discrepan incluso sobre el diámetro de la torre. Aquí 11,6 m de base y 11,3 m de altura sirven como prueba de modelado, no como medida histórica.</p>
+        <small>Fuentes: Sáez Rodríguez, <cite>Almenaras</cite>, pp. 237–241; <cite>Defensas de Gibraltar</cite>, pp. 227–228.</small>
+      </section>
+      <section id="cityNotes" hidden>
+        <h2>Contorno de costa · 1726</h2>
+        <p><strong>Solo base territorial; no es la ciudad reconstruida.</strong> Geometría generada en Blender. Barra gráfica: 300 toesas / 354 px = 1,652 m/px en esta copia. Costa trazada a mano; altura terrestre y extensión de agua son hipótesis. No hay anclaje geográfico externo.</p>
+        <img id="plan" src="./20046500-bn.jpg" alt="Plano de Verboom de 1726: línea de costa, desembocadura del río y defensas proyectadas">
+        <small>Fuente: IECA1989000465, Verboom, 20 septiembre 1726. La imagen y el modelo están en marcos locales; no confundir proyecto con obra ejecutada.</small>
+      </section>
+      <div class="download">
+        <a href="./algeciras-fenix.glb" download>Descargar escena integrada (.glb)</a>
+        <a href="./medidas-metricas.json">Consultar fuentes y medidas (JSON)</a>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>

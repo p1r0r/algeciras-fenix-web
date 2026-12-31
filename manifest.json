@@ -1,0 +1,271 @@
+{
+  "version": "0.4.0",
+  "catalog": "0.1.0",
+  "status": "demo",
+  "file": "index.html",
+  "bytes": 12062,
+  "sha256": "3446a5e18e6e00aea6fed3be279c77aff1f4fe0512e1df13054594077e40f6d5",
+  "assets": [
+    {
+      "file": "app.js",
+      "bytes": 57650,
+      "sha256": "e32358648ed29d4665c56b8770a494da49414df99ef46511ad0fff969cada24a"
+    },
+    {
+      "file": "reconstruccion.js",
+      "bytes": 3462,
+      "sha256": "4eda649b38d6a807ef641b5451960350ad2decc87cfe1364a75f507b76fa1d94"
+    },
+    {
+      "file": "relieve.js",
+      "bytes": 22556,
+      "sha256": "33144d8bdbbb2b4c20d0352e312474ea868a3d6a5a0ece84321a6999c50741b0"
+    },
+    {
+      "file": "chunk.js",
+      "bytes": 656182,
+      "sha256": "925e7b203533a5e1c9bc8d5b6751f5fbeb133ea2dc7a5c5867bf62d4ea3569f7"
+    },
+    {
+      "file": "app.css",
+      "bytes": 15979,
+      "sha256": "437229d10b7d02fef0030caffdd24b284dc25270931a91e10e05dffa67dc2bb2"
+    },
+    {
+      "file": "three-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "file": "isla-verde.glb",
+      "bytes": 972804,
+      "sha256": "9eb3d2879bc7c103d491c6595141ff93f0b401d27e97bd1384196846f0d8e432"
+    },
+    {
+      "file": "san-garcia.glb",
+      "bytes": 827040,
+      "sha256": "6d2533be07834ecd639416bc88ff02935d5bd069afcc0097c1089247d00b328d"
+    },
+    {
+      "file": "litoral.glb",
+      "bytes": 7082244,
+      "sha256": "9bc8da4bdcf55a5bd2cea4378649f3ee94bd441b903863f631f3f606c62029a6"
+    },
+    {
+      "file": "villa.glb",
+      "bytes": 3301284,
+      "sha256": "696636fdcab2ca61bbec83452857fbc2df4a83d5bcf84496e64f1ab67803bb42"
+    },
+    {
+      "file": "almenaras.glb",
+      "bytes": 1948420,
+      "sha256": "4b670b9135f5718b3c38ced8f8ffdc6ef437d72508a56d57d1becd53c33b2394"
+    },
+    {
+      "file": "baterias.glb",
+      "bytes": 1239500,
+      "sha256": "76358f49cd1aca645c8f92158c919a2d3ecd11099769531f17220d34b3c769e1"
+    },
+    {
+      "file": "20069300-bn.jpg",
+      "bytes": 524777,
+      "sha256": "9a3c138c2e8e98f3fe225e8cd5a5ab99bb244f71ed8a3efd689f25eb89625191"
+    },
+    {
+      "file": "20052400-bn.jpg",
+      "bytes": 444843,
+      "sha256": "1287e891f90063448ba306f8d9df3293ff045271a5eda76bfdae7e6886da1ce1"
+    },
+    {
+      "file": "20052401-bn.jpg",
+      "bytes": 478076,
+      "sha256": "23e693c31656e46d4a745617f0d57efc5b748337317358b782888e938a433246"
+    },
+    {
+      "file": "20063800-color.jpg",
+      "bytes": 420300,
+      "sha256": "ccb2a04d4f982f1f8923005d7cc3babad5325ce2952576de5d51453500ec1815"
+    },
+    {
+      "file": "20046500-bn.jpg",
+      "bytes": 551578,
+      "sha256": "4d2eb068bf76d694fd9837b9e9893da7a1d63631bccd3280f67f5e067804ae6a"
+    },
+    {
+      "file": "20042900-color.jpg",
+      "bytes": 470432,
+      "sha256": "788f8a008acc56e88c0c729050d4deddf8bb4d38b7835a27b33628d4a3d61147"
+    },
+    {
+      "file": "guadalmesi-metrica.glb",
+      "bytes": 823608,
+      "sha256": "9d110b7a86f7880882b7644444d2b150e387d60c033d64e25a3b199661c0aaea"
+    },
+    {
+      "file": "fraile-metrica.glb",
+      "bytes": 340520,
+      "sha256": "8477426f96da478d7214b35040aabbda25d11a87dbcee477feabcacac0020850"
+    },
+    {
+      "file": "punta-carnero-metrica.glb",
+      "bytes": 470828,
+      "sha256": "866c66718e72ebeeb71b19cf4e326caaaaadf989977107bc8197bce73c63984c"
+    },
+    {
+      "file": "isla-verde-metrica.glb",
+      "bytes": 26876,
+      "sha256": "61b5a2ca82b385c7dbbc9c8603c6bd8c81443e549bcd90913484690e1f2b0ba5"
+    },
+    {
+      "file": "san-garcia-metrica.glb",
+      "bytes": 152272,
+      "sha256": "ae1aba5ab4ab66f305326ff404aa1294feccf833c0c10d375c2c11a605e896e6"
+    },
+    {
+      "file": "costa-1726-metrica.glb",
+      "bytes": 13320,
+      "sha256": "a7c91121a6a6512b7c85a862d8ba4102c029f03ffe14c3cb4fc9cbbd046ee0b1"
+    },
+    {
+      "file": "algeciras-fenix.glb",
+      "bytes": 6612420,
+      "sha256": "d388968a546e71eea39e1beb982f3947d3435c2e905ff13ea3b6154694f2e6b5"
+    },
+    {
+      "file": "algeciras-ciudad-bahia-blender.png",
+      "bytes": 1611506,
+      "sha256": "6f6474c9c0ce0fff38d61524b57311e1be4ae6cb0dd5426d1938c2883608b47d"
+    },
+    {
+      "file": "algeciras-escena-completa-blender.png",
+      "bytes": 3694680,
+      "sha256": "a1b630c157cda0c1e0d5422080eb09920454a613b634bff798afc5c137f33510"
+    },
+    {
+      "file": "medidas-metricas.json",
+      "bytes": 6087,
+      "sha256": "0f3a66d28255b2e7620d0f3f5234c60910872a8281f0c09cfdaf0be4d7e7e1e4"
+    },
+    {
+      "file": "reconstruccion.html",
+      "bytes": 12582,
+      "sha256": "c4d7e7edd1297be73822fb0327de1921aedcfdd7d1f71f67df82813e30dfa575"
+    }
+  ],
+  "forts": "0.3.0",
+  "references": [
+    {
+      "id": "IECA1989000693",
+      "url": "https://ws089.juntadeandalucia.es/institutodeestadisticaycartografia/cartoteca/mapa/ieca1989000693",
+      "rights": "Archivo General de Simancas, vía Cartoteca IECA · CC BY 4.0",
+      "images": [
+        "20069300-bn.jpg"
+      ]
+    },
+    {
+      "id": "IECA1989000524",
+      "url": "https://ws089.juntadeandalucia.es/institutodeestadisticaycartografia/cartoteca/mapa/ieca1989000524",
+      "rights": "Archivo General de Simancas, vía Cartoteca IECA · CC BY 4.0",
+      "images": [
+        "20052400-bn.jpg",
+        "20052401-bn.jpg"
+      ]
+    },
+    {
+      "id": "ALMORAIMA36",
+      "url": "https://institutoecg.es/wp-content/uploads/2019/02/ALMORAIMA36web-2.pdf#page=295",
+      "rights": "Referencia y paráfrasis. Figuras excluidas; derechos pendientes."
+    },
+    {
+      "id": "ISLA",
+      "url": "https://institutoecg.es/2020/04/la-isla-de-algeciras-por-angel-j-saez-rodriguez-en-europa-sur/",
+      "rights": "Solo referencia. Sin autorización de reproducción."
+    },
+    {
+      "id": "DEFENSAS",
+      "url": "https://institutoecg.es/wp-content/uploads/2025/11/18.-Saez-2007-Defensas-de-Gibraltar-CT.pdf#page=229",
+      "rights": "Referencia y paráfrasis. Figuras excluidas."
+    },
+    {
+      "id": "ALMENARAS",
+      "url": "https://institutoecg.es/wp-content/uploads/2022/04/16.-Saez-2001-Almenaras-Estrecho-CT.pdf#page=240",
+      "rights": "Referencia y paráfrasis. Sin reutilización de ilustraciones."
+    },
+    {
+      "id": "FUERTES",
+      "url": "https://www.europasur.es/algeciras/Fuertes-baterias-siglo-XVIII-Algeciras_0_1712229079.html",
+      "rights": "Solo referencia. Imágenes y texto excluidos."
+    },
+    {
+      "id": "IECA1989000638",
+      "url": "https://ws089.juntadeandalucia.es/institutodeestadisticaycartografia/cartoteca/mapa/ieca1989000638",
+      "rights": "Archivo General de Simancas, vía Cartoteca IECA · CC BY 4.0",
+      "images": [
+        "20063800-color.jpg"
+      ]
+    },
+    {
+      "id": "IECA1989000465",
+      "url": "https://ws089.juntadeandalucia.es/institutodeestadisticaycartografia/cartoteca/mapa/ieca1989000465",
+      "rights": "Archivo General de Simancas, vía Cartoteca IECA · CC BY 4.0",
+      "images": [
+        "20046500-bn.jpg"
+      ]
+    },
+    {
+      "id": "IECA1989000429",
+      "url": "https://ws089.juntadeandalucia.es/institutodeestadisticaycartografia/cartoteca/mapa/ieca1989000429",
+      "rights": "Archivo General de Simancas, vía Cartoteca IECA · CC BY 4.0",
+      "images": [
+        "20042900-color.jpg"
+      ]
+    },
+    {
+      "id": "VERBOOM",
+      "url": "https://www.europasur.es/algeciras/Jorge-Prospero-Verboom-Algeciras-moderna_0_1527747708.html",
+      "rights": "Solo referencia. Sin reproducción."
+    },
+    {
+      "id": "MICHELENA",
+      "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/4025333",
+      "rights": "Consulta por unidad. Sin imágenes."
+    },
+    {
+      "id": "CEGET",
+      "url": "https://ejercito.defensa.gob.es/unidades/Madrid/ceget/Organizacion/index.html",
+      "rights": "Consulta y reproducción sujetas al archivo."
+    },
+    {
+      "id": "AGMM",
+      "url": "https://ejercito.defensa.gob.es/unidades/Madrid/ihycm/Archivos/archivos-generales/cartoteca-agm-madrid.html",
+      "rights": "Consulta y reproducción sujetas al archivo."
+    },
+    {
+      "id": "GUERRA",
+      "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/1309964",
+      "rights": "Consulta por expediente. Sin imágenes."
+    }
+  ],
+  "three": "0.188.0",
+  "source_ids": [
+    "trazado",
+    "cauce",
+    "perfil",
+    "torre",
+    "orillas"
+  ],
+  "rights": [
+    {
+      "id": "texto",
+      "use": "demo-local",
+      "credit": "Algeciras Fénix · Ejercicios de lectura",
+      "limits": "Textos sintéticos para prueba interna. Sin autorización de publicación."
+    },
+    {
+      "id": "dibujo",
+      "use": "demo-local",
+      "credit": "Algeciras Fénix · Ilustración vectorial original",
+      "limits": "Esquema de prueba sin escala. Sin uso cartográfico ni navegación sobre el terreno."
+    }
+  ]
+}

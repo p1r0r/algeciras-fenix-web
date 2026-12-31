@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="robots" content="noindex">
+  <title>Algeciras Fénix · Atlas histórico</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./app.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="map"><path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17M15 5v17"/></g>
+    <g id="book"><path d="M2 4q6-2 10 1 4-3 10-1v16q-6-2-10 1-4-3-10-1zM12 5v16"/></g>
+    <g id="info"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.5"/></g>
+    <g id="route"><circle cx="5" cy="18" r="3"/><circle cx="19" cy="5" r="3"/><path d="M8 18h10a3 3 0 000-6H6a3.5 3.5 0 010-7h10"/></g>
+    <g id="lens"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></g>
+    <g id="tune"><path d="M3 7h3m6 0h9M3 17h9m6 0h3"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></g>
+    <g id="fit-icon"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></g>
+    <g id="clock"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g>
+    <g id="next"><path d="M9 6l6 6-6 6"/></g>
+    <pattern id="ink" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(32)">
+      <path d="M0 0v3" stroke="#48432e" stroke-width="1.6"/>
+    </pattern>
+    <g id="ground" stroke="#504735" fill="none" stroke-width="1.1">
+      <path d="M2 50q11-3 19-1t22-1 35 1l17 1M9 53l25-1 33 1 18-1M23 56l42-1M36 58h13"/>
+      <path d="M4 47q19-7 30-4t52 2l8 3M5 46l4-3m0 3l6-5m-1 4l5-4m60 3l5-4m0 5l4-3M15 20h15m-10-3h16m32-5h12m-8 3h16" stroke-width=".7"/>
+    </g>
+    <g id="fort">
+      <use href="#ground"/>
+      <path d="M7 46l5-17 19-5 5 2 3-9 24 1 2 5 13-1 10 6 4 18-34 4z" fill="#e1cf9f"/>
+      <path d="M13 30l22 4 23-5 10 4 20-5M35 34l-2 14m35-15l3 15M39 18l14 3 10-3m-10 3v9M45 18V4l11 3-11 3" fill="none"/>
+      <path d="M34 34l23-5 1 21-25-2zM69 34l19-6 4 18-21 2zM53 21l10-3 1 10-11 2z" fill="url(#ink)"/>
+      <path d="M12 34l20 3m5 1l19-5m14 4l18-5M15 39h3m5 1h3m33-4h4m-13-12h-4" stroke-width="2"/>
+    </g>
+    <g id="tower">
+      <use href="#ground"/>
+      <path d="M9 48l18-9 17-2 22 3 22 8z" fill="url(#ink)"/>
+      <path d="M33 44l6-28-3-3v-5l4-1 1 3 5-1V6h6v3l5 1 1-3 5 1v6l-3 3 5 27q-17 5-32 0z" fill="#e8d7ad"/>
+      <path d="M51 17l9-1 5 28-14 2z" fill="url(#ink)"/>
+      <path d="M37 13q13 4 25 0M39 18q11 2 21 0M38 23h6m-7 4h6m-6 5h4m-5 5h5m5-12h2v5h-2zM44 45v-7q3-5 6 0v7" fill="#514832"/>
+    </g>
+    <g id="rock">
+      <use href="#ground"/>
+      <path d="M4 48l10-7 5-1 5-9 7-4 5-12 8-6 5 3 6 12 9 2 7 11 8 1 15 11z" fill="#e0cea2"/>
+      <path d="M5 48l15-8 6-9 5-3 6-13 7-5-3 18-8 11 13-7-10 16zm40 0l11-23 7 2-3 11 9-4 4 7 11 2 9 6z" fill="url(#ink)"/>
+      <path d="M12 48l20-15-9 12 6-2-3 5m12-23l-5 10m12-22l-2 15-6 5m12-17l2 9-5 9m18-6l-8 17m14-6l-4 9m10-6l6 6" fill="none"/>
+    </g>
+    <g id="river">
+      <path d="M2 43q22-46 44-12Q70 0 96 42L64 39Q75 48 94 52H12q40-11 31-14z" fill="#e6d9b4"/>
+      <path d="M3 42L21 23l-6 12 14-14-4 13 9-11 6 9 18-12-5 12 13-15-7 15 16-11 12 15 7 7-29-7-19-2-15 4z" fill="url(#ink)"/>
+      <path d="M5 52q60-15 38-16 33-5 13 3-12 3 35 13M18 45h17m0 4h32m-32 6h44m-58 3h21M19 38V13m-4 17l4-15 5 15-5-6zM78 40V20l-5 14 5-6 5 7" fill="none"/>
+    </g>
+    <g id="city">
+      <use href="#ground"/>
+      <path d="M9 43V31l8-5 6 4v-8l9-6 8 5v10l6-5V14l4-9 5 10v12l9-6 10 5v8l7-5 8 5v11z" fill="#e4d4ae"/>
+      <path d="M24 23l8-7 8 5zm22-8l4-10 5 10zm10 12l8-6 10 5zM10 31l7-5 6 5zm23-9h7v13h-7zm18-6h4v11h-4zm16 11h7v8h-7z" fill="url(#ink)"/>
+      <path d="M7 45V33h8v4h19v-5h9v4h24v-5h8v6h12v-4h6v13z" fill="#dec89c"/>
+      <path d="M8 40h84M15 37v8m19-8v8m9-9v9m24-9v9m8-9v9M49 18v4m-20 1v4m31 1v4M50 46q4-14 8 0" stroke-width="2"/>
+    </g>
+    <g id="ship" stroke="#385959" stroke-linejoin="round" fill="none" stroke-width="1.2">
+      <path d="M4 56q43 11 92-1L81 70H23z" fill="#50716a"/>
+      <path d="M19 62q35 6 67-1m-63 5q22 5 56 0" stroke="#e8d7ab"/>
+      <path d="M23 59V22m26 39V2m21 57V18M3 51l17 10 29-56 24 53 27-9M49 6l-38 50M49 4l43 52"/>
+      <path d="M49 6l17 3-17 3zM29 17h37q-8 8-2 14l-37-1q8-6 2-13zM26 35h41q-8 11-2 19l-42-1q8-9 3-18zM71 27l20 25-18 2q6-13-2-27M20 30L5 51h14q-4-10 1-21" fill="#f3e5bf"/>
+      <path d="M33 18l-3 10 30 1M31 36l-4 15 35 1m-27-15l-4 12m6-11l-2 9m2-27l-2 6M4 73h81M22 76h19m11 1h44M39 80h34"/>
+    </g>
+  </defs>
+</svg>
+
+  <a class="skip" href="#buscar">Saltar al contenido</a>
+  <header>
+    <div class="brand">Algeciras <i>Fénix</i></div>
+    <nav aria-label="Atlas">
+      <button id="cityNav">Ciudad 3D</button>
+      <button id="fortNav">Fuertes</button>
+      <button id="mapNav"><svg aria-hidden="true"><use href="#map"/></svg>Bahía</button>
+      <button id="sources"><svg aria-hidden="true"><use href="#book"/></svg>Fuentes</button>
+      <button id="about"><svg aria-hidden="true"><use href="#info"/></svg>Atlas</button>
+    </nav>
+    <button class="primary" id="guide"><svg aria-hidden="true"><use href="#route"/></svg><span>Ruta guiada</span></button>
+  </header>
+  <a class="reconstruction-link" href="./reconstruccion.html">
+    <strong>Recorrer la reconstrucción 3D</strong>
+    <span>Escena integrada y modelos individuales. Ciudad: plano de 1736; Isla Verde: planta de 1734. Sin georreferenciación.</span>
+  </a>
+  <main id="museum" hidden>
+    <div class="exhibit">
+      <div id="fortSelect" role="group" aria-label="Elegir fortificación"></div>
+      <div id="record"></div>
+      <div id="parts" role="group" aria-label="Piezas de la maqueta"></div>
+      <div id="notes"></div>
+    </div>
+    <section id="stage" aria-label="Estudio de fortificaciones">
+      <div id="views" role="group" aria-label="Representación">
+        <button value="plan">Plano</button><button value="3d">3D</button><button value="evidence">Evidencias</button>
+      </div>
+      <canvas id="model" hidden tabindex="0" aria-label="Maqueta. Gira con las flechas y amplía con más o menos."></canvas>
+      <div id="plates" hidden></div>
+      <div id="notice" role="status"></div>
+      <div id="camera" hidden role="group" aria-label="Cámara">
+        <button value="left" aria-label="Girar a la izquierda">↶</button>
+        <button value="right" aria-label="Girar a la derecha">↷</button>
+        <button value="in" aria-label="Acercar">+</button>
+        <button value="out" aria-label="Alejar">−</button>
+        <button value="reset" aria-label="Centrar maqueta"><svg aria-hidden="true"><use href="#fit-icon"/></svg></button>
+      </div>
+      <div id="detail" aria-live="polite"></div>
+    </section>
+  </main>
+  <main id="world" hidden>
+    <section id="panorama" aria-label="Algeciras y el Estrecho">
+      <canvas id="landscape" tabindex="0" aria-label="Gira con las flechas, acerca con más y aleja con menos. Selecciona lugares con el menú."></canvas>
+      <div id="shorePlan" hidden>
+        <svg viewBox="-570 -235 1080 700" role="img" aria-labelledby="shoreTitle">
+          <title id="shoreTitle"></title>
+          <polygon fill="#ded7b5" stroke="#f6e5bb" stroke-width="8"/>
+          <path fill="#ded7b5" d="M66 344L151 335L245 342L300 373L415 356V456L235 440L162 409Z M-50 77L-14 70L1 87L-18 105L-49 94Z"/>
+          <path stroke="#316764" stroke-width="10" fill="none" d="M-100 23Q-86 -47 -132 -161"/>
+          <path fill="#ae714b" d="M-90 0L-89 -53L-24 -95L48 -123L94 -111L99 12L65 -8Z"/>
+          <g fill="#183c37" font-size="32">
+            <text x="-546" y="-101">Guadalmesí</text>
+            <text x="-67" y="-144">Algeciras</text>
+            <text x="400" y="-144">N →</text>
+          </g>
+          <g fill="#fff5da" font-size="32">
+            <text x="-464" y="185">Punta Carnero</text>
+            <text x="19" y="114">Isla Verde</text>
+            <text x="98" y="307">Gibraltar</text>
+          </g>
+          <circle r="19" fill="#973519" stroke="white" stroke-width="6"/>
+        </svg>
+      </div>
+      <div id="worldLoad" role="status"></div>
+      <div id="worldTools">
+        <button id="sunset" aria-pressed="false">Ocaso</button>
+        <button data-key="ArrowLeft" aria-label="Girar a la izquierda">↶</button>
+        <button data-key="ArrowRight" aria-label="Girar a la derecha">↷</button>
+        <button data-key="+" aria-label="Acercar">+</button>
+        <button data-key="-" aria-label="Alejar">−</button>
+        <button id="centerWorld" aria-label="Restablecer vista"><svg aria-hidden="true"><use href="#fit-icon"/></svg></button>
+      </div>
+    </section>
+    <section id="gazetteer" aria-label="Guía del territorio">
+      <div class="itinerary">
+        <select id="district" aria-label="Filtrar por conjunto"></select>
+        <select id="site" aria-label="Elegir lugar"></select>
+        <button class="primary" id="nextStop">Siguiente parada</button>
+        <button class="text" id="flatWorld">Ver costa en 2D</button>
+      </div>
+      <div id="siteCard" aria-live="polite"></div>
+      <details id="worldSources"><summary>Fuentes, escala y leyenda</summary><div></div></details>
+    </section>
+  </main>
+  <main id="bay">
+    <section class="intro" aria-labelledby="heading">
+      <div class="eyebrow">Atlas histórico <span>·</span> 1724–1734</div>
+      <h1 id="heading">Bahía de Algeciras</h1>
+      <p id="question"></p>
+      <small>Demostración con datos sintéticos</small>
+    </section>
+    <section class="catalog" aria-label="Índice de lugares">
+      <div class="search">
+        <label><svg aria-hidden="true"><use href="#lens"/></svg><input type="search" id="buscar" placeholder="Buscar lugares o temas" aria-label="Buscar lugares o temas" maxlength="80"></label>
+        <button id="filters" aria-label="Filtros" aria-expanded="false" aria-controls="options"><svg aria-hidden="true"><use href="#tune"/></svg></button>
+      </div>
+      <div id="options" hidden>
+        <label>Tema<select id="topic"></select></label>
+        <label>Tipo de fuente<select id="type"></select></label>
+        <label>Certeza<select id="certainty"></select></label>
+        <button class="text" id="reset">Limpiar filtros</button>
+      </div>
+      <div class="indexTitle"><h2>Lugares</h2><span id="count" role="status"></span></div>
+      <ol id="list"></ol>
+      <div id="empty" hidden><p>Sin lugares para esta selección.</p><button class="text" id="clear">Ver todos los lugares</button></div>
+    </section>
+    <section class="chart" aria-label="Mapa esquemático de la bahía">
+      <div id="viewport" tabindex="0" aria-label="Mapa. Usa las flechas para desplazarte al ampliar.">
+        <div id="frame">
+          <div id="sheet">
+            <svg id="drawing" viewBox="0 0 1000 800" aria-hidden="true"></svg>
+            <div id="pins"></div>
+          </div>
+        </div>
+      </div>
+      <div class="zoom">
+        <button id="plus" aria-label="Ampliar mapa">+</button>
+        <button id="minus" aria-label="Reducir mapa">−</button>
+        <button id="fit" aria-label="Restablecer mapa"><svg aria-hidden="true"><use href="#fit-icon"/></svg></button>
+      </div>
+      <div class="caption">Esquema ilustrativo · Sin escala</div>
+      <div class="timeline" role="group" aria-label="Filtrar por año">
+        <strong><svg aria-hidden="true"><use href="#clock"/></svg>Periodo</strong>
+        <button id="all" aria-pressed="true">Todos</button>
+        <div id="years"></div>
+      </div>
+    </section>
+  </main>
+  <dialog aria-labelledby="panelTitle">
+    <button class="close" aria-label="Cerrar">×</button>
+    <article></article>
+  </dialog>
+  <div id="loading" role="status">Cargando el atlas…</div>
+  <noscript>Activa JavaScript para consultar la demostración.</noscript>
+</body>
+</html>

@@ -1,0 +1,319 @@
+{
+  "frame": "Marco local provisional: X derecha de la lámina, Y arriba de la lámina, Z altura; norte verdadero y anclaje WGS84 pendientes",
+  "units": {
+    "system": "METRIC",
+    "scale_length": 1,
+    "metres_per_blender_unit": 1
+  },
+  "calibration": {
+    "source": "IECA1989000465",
+    "image": "20046500-bn.jpg",
+    "scale": "barra gráfica 300 toesas; no usar DPI del JPEG",
+    "scale_ratio": "not specified in local copy",
+    "bar_px": [
+      975,
+      1329
+    ],
+    "bar_m": 584.710893,
+    "m_per_px": 1.6517256864406782,
+    "error_px_ends": 3,
+    "certainty": "measured in digital reproduction",
+    "note": "±~1% por lectura de marcas; norte y terreno vertical no acreditados"
+  },
+  "shoreline": {
+    "source": "IECA1989000465",
+    "scale": "300 toesas/354 px",
+    "certainty": "inferred",
+    "measured": false,
+    "inferred": true,
+    "hypothetical": false,
+    "pixel_origin": [
+      940,
+      740
+    ],
+    "pixel_points": [
+      [
+        11,
+        1040
+      ],
+      [
+        65,
+        945
+      ],
+      [
+        109,
+        860
+      ],
+      [
+        165,
+        790
+      ],
+      [
+        222,
+        731
+      ],
+      [
+        301,
+        731
+      ],
+      [
+        389,
+        745
+      ],
+      [
+        481,
+        751
+      ],
+      [
+        568,
+        758
+      ],
+      [
+        659,
+        785
+      ],
+      [
+        752,
+        816
+      ],
+      [
+        840,
+        816
+      ],
+      [
+        906,
+        814
+      ],
+      [
+        938,
+        755
+      ],
+      [
+        990,
+        797
+      ],
+      [
+        1060,
+        795
+      ],
+      [
+        1150,
+        767
+      ],
+      [
+        1235,
+        751
+      ],
+      [
+        1340,
+        746
+      ],
+      [
+        1444,
+        754
+      ],
+      [
+        1536,
+        780
+      ],
+      [
+        1658,
+        782
+      ],
+      [
+        1770,
+        813
+      ],
+      [
+        1910,
+        851
+      ]
+    ],
+    "terrain_z": "hypothetical"
+  },
+  "tower": {
+    "source": "ALMENARAS pp. 217–222",
+    "scale": "no scaled drawing available",
+    "certainty": "hypothetical",
+    "measured": false,
+    "inferred": true,
+    "hypothetical": true,
+    "documented_features": [
+      "cilindro",
+      "plinto",
+      "alambor",
+      "dos boceles",
+      "terrado a barbeta",
+      "vanos opuestos",
+      "ladronera"
+    ],
+    "dimensions_m": {
+      "base_diameter": 14.7,
+      "upper_diameter": 11.9,
+      "height_above_base": 12.35,
+      "inner_radius": 3.8,
+      "entrance_sill": 3.3
+    },
+    "position": "local staging origin ONLY; actual relative position to city unmeasured"
+  },
+  "fraile": {
+    "source": "ALMENARAS cap. 14.16",
+    "scale": "no scaled drawing available",
+    "certainty": "hypothetical",
+    "measured": false,
+    "inferred": true,
+    "hypothetical": true,
+    "base_width_m": 9.6,
+    "height_m": 10.5,
+    "documented_features": [
+      "planta cuadrangular",
+      "talud",
+      "dos ladroneras",
+      "garita con losas",
+      "garita con cúpula de ladrillo"
+    ],
+    "position": "local staging origin ONLY"
+  },
+  "punta_carnero": {
+    "source": "ALMENARAS cap. 15.1",
+    "scale": "1849 plan not available locally",
+    "certainty": "hypothetical",
+    "measured": false,
+    "inferred": true,
+    "hypothetical": true,
+    "base_width_m": 13.4,
+    "height_m": 14.4,
+    "documented_features": [
+      "planta cuadrangular",
+      "cuatro ladroneras de esquina"
+    ],
+    "position": "local staging origin ONLY"
+  },
+  "isla_verde": {
+    "source": "IECA1989000693",
+    "scale": "barra gráfica 30 toesas/462 px; lámina planta aprox. 1:576",
+    "certainty": "inferred",
+    "measured": false,
+    "inferred": true,
+    "hypothetical": true,
+    "m_per_px": 0.12656079935064934,
+    "pixel_origin": [
+      1040,
+      700
+    ],
+    "pixel_outline": [
+      [
+        570,
+        418
+      ],
+      [
+        637,
+        373
+      ],
+      [
+        704,
+        372
+      ],
+      [
+        773,
+        416
+      ],
+      [
+        806,
+        396
+      ],
+      [
+        869,
+        416
+      ],
+      [
+        929,
+        482
+      ],
+      [
+        1082,
+        563
+      ],
+      [
+        1223,
+        642
+      ],
+      [
+        1454,
+        731
+      ],
+      [
+        1520,
+        793
+      ],
+      [
+        1458,
+        896
+      ],
+      [
+        1394,
+        971
+      ],
+      [
+        1239,
+        994
+      ],
+      [
+        1149,
+        994
+      ],
+      [
+        1039,
+        1009
+      ],
+      [
+        965,
+        993
+      ],
+      [
+        898,
+        912
+      ],
+      [
+        829,
+        877
+      ],
+      [
+        752,
+        865
+      ],
+      [
+        666,
+        816
+      ],
+      [
+        602,
+        758
+      ]
+    ],
+    "built_status": "cimientos representados en plano de julio de 1734; no fortaleza final",
+    "position": "local plan origin ONLY; relation to city not georeferenced"
+  },
+  "san_garcia": {
+    "source": "ALMENARAS pp. 237–241; DEFENSAS pp. 227–228",
+    "scale": "no scaled drawing available",
+    "certainty": "hypothetical",
+    "measured": false,
+    "inferred": true,
+    "hypothetical": true,
+    "base_diameter_m": 11.6,
+    "height_m": 11.3,
+    "documented_features": [
+      "torre cilíndrica",
+      "entrada elevada",
+      "recinto de artillería posterior"
+    ],
+    "limit": "Diámetros contradictorios; batería y terrado sin planta disponible",
+    "position": "local staging origin ONLY"
+  },
+  "other_scales": {
+    "IECA1989000693_plan": "1:576 = 5.76 m/cm; not applied to tower",
+    "IECA1989000524": "1:515 = 5.15 m/cm; separate document",
+    "IECA1989000693_profile": "1:278 = 2.78 m/cm; separate view"
+  }
+}
